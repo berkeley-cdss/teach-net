@@ -1,0 +1,7 @@
+# The links shown in the top navigation bar.
+# To add a page to the menu, copy one block and change the title and url.
+# The url should match the page's `permalink` (or its path).
+- title: Teach-Net
+  url: /
+- title: Teaching resources
+  url: /resources/

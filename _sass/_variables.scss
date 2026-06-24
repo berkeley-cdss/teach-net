@@ -1,0 +1,32 @@
+// UC Berkeley brand colours and shared design values.
+// Change a value here and it updates everywhere on the site.
+
+// Primary palette (from the UC Berkeley visual identity).
+$berkeley-blue: #002676;
+$founders-rock: #003262;
+$california-gold: #fdb515;
+
+// Neutrals chosen to meet WCAG AA contrast on a white background.
+$ink: #1a1a1a; // body text
+$slate: #46535e; // muted/secondary text
+$line: #d3dae0; // hairline borders
+$cloud: #f2f5f7; // soft background fill
+$white: #ffffff;
+
+// Roles — reference these in components so meaning stays clear.
+$text-color: $ink;
+$muted-color: $slate;
+$link-color: $berkeley-blue;
+$link-hover-color: $founders-rock;
+$accent-color: $california-gold;
+$header-bg: $berkeley-blue;
+$footer-bg: $founders-rock;
+
+// Typography.
+$font-sans: "Inter", system-ui, -apple-system, "Segoe UI", roboto, helvetica, arial, sans-serif;
+$font-serif: "Source Serif 4", georgia, "Times New Roman", serif;
+$font-mono: "Source Code Pro", "SFMono-Regular", menlo, consolas, monospace;
+
+// Layout.
+$content-width: 960px;
+$radius: 6px;

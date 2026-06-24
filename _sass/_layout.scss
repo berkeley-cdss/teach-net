@@ -1,0 +1,127 @@
+// Header, navigation, main content and footer layout.
+
+// ---- Header -------------------------------------------------------------
+.site-header {
+  background: $header-bg;
+  border-bottom: 4px solid $california-gold; // signature Berkeley gold bar.
+  color: $white;
+}
+
+.site-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.site-brand {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: $white;
+  line-height: 1.1;
+
+  &:hover,
+  &:focus {
+    color: $white;
+  }
+}
+
+.site-brand__cal {
+  font-family: $font-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 0.01em;
+}
+
+.site-brand__name {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: $california-gold;
+}
+
+// ---- Navigation ---------------------------------------------------------
+.site-nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+
+.site-nav__link {
+  color: $white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.35rem 0;
+  border-bottom: 2px solid transparent;
+
+  &:hover,
+  &:focus {
+    color: $white;
+    border-bottom-color: $california-gold;
+  }
+
+  &[aria-current="page"] {
+    border-bottom-color: $california-gold;
+  }
+}
+
+// ---- Main content -------------------------------------------------------
+.page-content {
+  flex: 1 0 auto; // pushes the footer down on short pages.
+  padding: 2.5rem 0 3.5rem;
+}
+
+.page-header {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid $line;
+}
+
+.page-header h1 {
+  margin-top: 0;
+}
+
+.page-subtitle {
+  font-size: 1.2rem;
+  color: $muted-color;
+  margin-top: -0.25rem;
+}
+
+// Keep reading lines comfortable for long blocks of text.
+.page-content article {
+  max-width: 42rem;
+}
+
+// ---- Footer -------------------------------------------------------------
+.site-footer {
+  background: $footer-bg;
+  color: $white;
+  padding: 2rem 0;
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+
+.site-footer a {
+  color: $california-gold;
+}
+
+.site-footer__org {
+  font-weight: 600;
+  margin: 0;
+}
+
+.site-footer__note {
+  margin: 0;
+  max-width: 32rem;
+}

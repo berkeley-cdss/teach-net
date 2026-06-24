@@ -1,0 +1,16 @@
+# Jekyll build output
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Test output and screenshots
+tmp/
+
+# Ruby dependencies installed locally
+vendor/
+.bundle/
+
+# Editor / OS noise
+.DS_Store
+*.swp

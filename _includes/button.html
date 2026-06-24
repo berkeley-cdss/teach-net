@@ -1,0 +1,12 @@
+{%- comment -%}
+  A prominent link styled as a button.
+
+  Use it inside any Markdown page like this:
+
+    {% include button.html text="Subscribe to Teach-Net" url="mailto:teach-net+subscribe@lists.berkeley.edu" %}
+
+  Options:
+    text - the words shown on the button.
+    url  - where the button links to (a web address or mailto: link).
+{%- endcomment -%}
+<a class="button" href="{{ include.url }}">{{ include.text }}</a>
