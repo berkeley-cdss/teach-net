@@ -1,0 +1,18 @@
+{%- comment -%}
+  A highlighted box for tips, notes, or warnings.
+
+  Use it inside any Markdown page like this:
+
+    {% include callout.html title="Good to know" content="Reply goes to everyone." %}
+
+  Options:
+    title   - optional heading shown in bold at the top of the box.
+    content - the text to show. Plain text or simple Markdown links work.
+    type    - optional style: "note" (default), "tip", or "warning".
+{%- endcomment -%}
+<aside class="callout callout--{{ include.type | default: 'note' }}">
+  {%- if include.title -%}
+    <p class="callout__title">{{ include.title }}</p>
+  {%- endif -%}
+  <div class="callout__body">{{ include.content | markdownify }}</div>
+</aside>
