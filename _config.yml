@@ -1,0 +1,37 @@
+# Site settings — edit the values below to change site-wide text.
+# After editing this file you must stop and restart the local server.
+title: Teach-Net
+tagline: A teaching forum for Berkeley faculty and staff
+description: >-
+  Teach-Net is a moderated email forum open to UC Berkeley faculty and staff to
+  share ideas and resources and communicate about teaching.
+author: UC Berkeley Center for Teaching & Learning
+
+# The web address where the site lives. Update these when you publish.
+# For a GitHub Pages "project" site the URL is https://<user>.github.io and
+# the baseurl is "/<repository-name>". For a custom domain, set baseurl to "".
+url: ""
+baseurl: ""
+
+# Build settings — you normally do not need to change anything below this line.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+sass:
+  style: compressed
+
+plugins:
+  - jekyll-sitemap
+
+# Files and folders that should not be copied into the published site.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - spec
+  - .devcontainer
+  - .github
+  - script
