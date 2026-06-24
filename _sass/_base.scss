@@ -1,0 +1,128 @@
+// Base element styles and accessibility helpers.
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%; // respect the reader's browser default (16px).
+}
+
+body {
+  margin: 0;
+  font-family: $font-sans;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: $text-color;
+  background-color: $white;
+  // Lay the page out as a column so the footer sits at the bottom.
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  max-width: $content-width;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+// Headings use the serif brand face.
+h1,
+h2,
+h3,
+h4 {
+  font-family: $font-serif;
+  line-height: 1.2;
+  color: $founders-rock;
+  margin: 2rem 0 0.75rem;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+h2 {
+  font-size: 1.6rem;
+}
+h3 {
+  font-size: 1.25rem;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: $link-color;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+
+  &:hover,
+  &:focus {
+    color: $link-hover-color;
+  }
+}
+
+// A clearly visible focus ring for keyboard users on every interactive element.
+a:focus-visible,
+button:focus-visible,
+.button:focus-visible,
+.skip-link:focus {
+  outline: 3px solid $california-gold;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+code,
+pre {
+  font-family: $font-mono;
+  font-size: 0.95em;
+}
+
+code {
+  background: $cloud;
+  padding: 0.15em 0.35em;
+  border-radius: 3px;
+}
+
+pre {
+  background: $cloud;
+  padding: 1rem;
+  border-radius: $radius;
+  overflow-x: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid $line;
+  margin: 2rem 0;
+}
+
+// Visible only when focused: lets keyboard users skip the navigation.
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -3rem;
+  z-index: 100;
+  background: $white;
+  color: $berkeley-blue;
+  padding: 0.6rem 1rem;
+  border-radius: $radius;
+  text-decoration: none;
+  transition: top 0.15s ease-in-out;
+
+  &:focus {
+    top: 0.5rem;
+  }
+}
