@@ -1,0 +1,31 @@
+# Runs the accessibility checks (spec/) on every push and pull request.
+name: Accessibility tests
+
+on:
+  - push
+  - pull_request
+  - workflow_dispatch
+
+jobs:
+  a11y:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+      - name: Run accessibility tests
+        run: bundle exec rspec
+      - name: Summary
+        if: failure()
+        run: ruby spec/support/spec_summary.rb
+      - name: Keep screenshots from failed tests
+        uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: screenshots
+          path: ${{ github.workspace }}/tmp/capybara
+          if-no-files-found: ignore
+          retention-days: 7
